@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "604969616699",
+    "project_id": "pawpal-857df",
+    "storage_bucket": "pawpal-857df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604969616699:android:30bd3532f3c5d72ffaa31e",
+        "android_client_info": {
+          "package_name": "com.example.pawpal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr02AbgvaRAo0vLZt6t1LQJRZ5Ycy8PU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
